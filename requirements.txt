@@ -1,8 +1,6 @@
-streamlit 
-langchain 
-langchain_ollama
-selenium
+streamlit
+requests
 beautifulsoup4
-lxml 
-html5lib
+pandas
+numpy
 python-dotenv

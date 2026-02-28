@@ -1,16 +1,28 @@
-# AI-Web-Scraper
-An AI web scraper using ollama, brightdata, selenium and other libraries.
+# Horse Racing Analysis Tipster App
 
+Streamlit app that:
 
-# 💻 Launch Your Software Development Career Today!  
+- Scrapes **At The Races** racecard pages.
+- Extracts runner-level fields (horse, trainer, jockey, form, odds, and tip snippets where present).
+- Scores each horse using pro-tipster style factors:
+  - recent form
+  - trainer profile
+  - jockey profile
+  - course record
+  - distance record
+  - age profile
+  - carried weight
+- Converts odds to implied probabilities and computes **Expected Value (EV)** per horse.
+- Ranks runners by EV to surface potential value bets.
 
-🎓 **No degree? No problem!** My program equips you with everything you need to break into tech and land an entry-level software development role.  
+## Run locally
 
-🚀 **Why Join?**  
-- 💼 **$70k+ starting salary potential**  
-- 🕐 **Self-paced:** Complete on your own time  
-- 🤑 **Affordable:** Low risk compared to expensive bootcamps or degrees
-- 🎯 **45,000+ job openings** in the market  
+```bash
+pip install -r requirements.txt
+streamlit run main.py
+```
 
-👉 **[Start your journey today!](https://techwithtim.net/dev)**  
-No experience needed—just your determination. Future-proof your career and unlock six-figure potential like many of our students have!  
+## Notes
+
+- ATR page markup can vary by meeting/race type; scraper uses flexible selectors and best-effort extraction.
+- This is an analytics aid, not guaranteed betting advice.
